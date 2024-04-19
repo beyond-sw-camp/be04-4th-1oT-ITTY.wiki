@@ -6,7 +6,7 @@ Welcome to the be04-4th-1oT-ITTY wiki!
 
 [01. Java Convention](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/01.-Java-Convention)
 
-[02. Build Sequence](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/01.-Java-Convention)
+[02. Build Sequence](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/02.-Build-Sequence)
 
 [03. Redis Settings](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/03.-Redis-settings)
 
